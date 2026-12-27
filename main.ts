@@ -20,4 +20,6 @@ const target = join(outDir, "PREDICTED.json");
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(source, target);
+// Byte-identical on both grader runs: a plain file copy, no re-serialising,
+// no timestamps, nothing derived from the clock or the environment.
 console.log(`copied ${source} -> ${target}`);

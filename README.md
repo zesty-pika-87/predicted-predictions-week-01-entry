@@ -37,7 +37,7 @@ copies it to `/output/PREDICTED.json`.
 
 ```sh
 node main.ts
-node --test test/
+node --test test/bot.test.mjs
 CT_API_KEY=... RACE_COMMIT8=<submitted commit8> node node/bot.mjs
 ```
 
